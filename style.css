@@ -1,0 +1,161 @@
+      /* General Theme */
+      body {
+          font-family: 'Quicksand', sans-serif;
+          background-color: #fffaf7;
+          color: #4b3d2f;
+      }
+
+      /* Navbar */
+      .navbar {
+          background-color: #3b2f2f !important;
+      }
+
+      .navbar-brand img {
+          filter: drop-shadow(0 0 3px #f8d49d);
+      }
+
+      .nav-link {
+          color: #f5e8d9 !important;
+          font-weight: 500;
+          transition: 0.3s;
+      }
+
+      .nav-link:hover {
+          color: #f1b95c !important;
+      }
+
+
+      /* Home Section */
+      #home {
+          background: linear-gradient(rgba(255, 239, 220, 0.7), rgba(255, 239, 220, 0.7)),
+              url('./images/pexels-lulizler-3256810.jpg') center/cover no-repeat;
+          color: #3b2f2f;
+          padding: 120px 0;
+      }
+
+      #home h1 {
+          font-family: 'Playfair Display', serif;
+          font-weight: 600;
+          color: #2e221e;
+      }
+
+      #home p {
+          max-width: 700px;
+          margin: auto;
+          font-size: 1.2rem;
+      }
+
+      /* Carousel */
+      .carousel-inner img {
+          border-radius: 10px;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Menu Section */
+      #menu {
+          background-color: #fffaf4;
+      }
+
+      #menu h2 {
+          font-family: 'Playfair Display', serif;
+          color: #3b2f2f;
+          margin-bottom: 50px;
+      }
+
+      .card {
+          border: none;
+          border-radius: 15px;
+          overflow: hidden;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .card-img-top {
+          border-bottom: 3px solid #f1b95c;
+      }
+
+      .card-title {
+          font-family: 'Playfair Display', serif;
+          color: #3b2f2f;
+          font-weight: 600;
+      }
+
+      .card-text {
+          color: #6d5c50;
+      }
+
+      /* About Us */
+      #aboutus {
+          background-color: #fdf2e9;
+          padding: 80px 0;
+      }
+
+      #aboutus h2 {
+          font-family: 'Playfair Display', serif;
+          text-align: center;
+          margin-bottom: 40px;
+      }
+
+      #aboutus p {
+          max-width: 750px;
+          margin: auto;
+          color: #5a4a3b;
+          line-height: 1.7;
+          text-align: center;
+      }
+
+      /* Contact Us */
+      #contactus {
+          background-color: #fffaf4;
+          padding: 80px 0;
+      }
+
+      #contactus h2 {
+          font-family: 'Playfair Display', serif;
+          text-align: center;
+          margin-bottom: 40px;
+      }
+
+      #contactus form {
+          max-width: 600px;
+          margin: auto;
+      }
+
+      #contactus input,
+      #contactus textarea {
+          border-radius: 10px;
+          border: 1px solid #d4c3b2;
+          padding: 12px 15px;
+          margin-bottom: 15px;
+          width: 100%;
+      }
+
+      #contactus button {
+          background-color: #f1b95c;
+          color: #3b2f2f;
+          border: none;
+          padding: 12px 25px;
+          border-radius: 8px;
+          font-weight: 600;
+          cursor: pointer;
+          transition: 0.3s;
+      }
+
+      #contactus button:hover {
+          background-color: #d9a64f;
+      }
+
+      /* Footer */
+      #footer {
+          background-color: #453939;
+          color: #f8e8cc;
+          font-size: 0.95rem;
+          padding: 18px;
+          text-align: center;
+          margin: 0;
+
+      }
